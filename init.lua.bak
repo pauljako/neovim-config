@@ -1,0 +1,37 @@
+local vim = vim
+local Plug = vim.fn['plug#']
+
+vim.call('plug#begin')
+
+Plug('cocopon/iceberg.vim')
+Plug('williamboman/mason.nvim')
+Plug('williamboman/mason-lspconfig.nvim')
+Plug('neovim/nvim-lspconfig')
+Plug('lewis6991/gitsigns.nvim')
+Plug('nvim-tree/nvim-web-devicons')
+Plug('nvim-lualine/lualine.nvim')
+Plug('akinsho/bufferline.nvim')
+Plug('xiyaowong/transparent.nvim')
+Plug('folke/lazydev.nvim')
+
+vim.call('plug#end')
+
+vim.cmd('silent! colorscheme iceberg')
+
+require('mason').setup()
+require("mason-lspconfig").setup()
+vim.lsp.set_log_level("debug")
+require'lspconfig'.nil_ls.setup{}
+require'lspconfig'.pylyzer.setup{}
+require('gitsigns').setup()
+
+require('lualine').setup()
+
+vim.opt.termguicolors = true
+--require('bufferline').setup()
+
+require('transparent').setup()
+
+require('lazydev').setup()
+
+vim.cmd('set number')
