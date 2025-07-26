@@ -6,7 +6,7 @@ return {
         "williamboman/mason-lspconfig.nvim",
         config = function()
             require('mason-lspconfig').setup {
-                ensure_installed = {"nil_ls", "pyright", "gopls"}
+                ensure_installed = {"pyright", "gopls"}
             }
         end
     }, {

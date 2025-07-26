@@ -31,6 +31,7 @@ return {
             },
             debug = true
         }
-        vim.keymap.set("n", "<C-s-i>", vim.lsp.buf.format, {})
+        vim.keymap.set("n", "<C-s-i>", vim.lsp.buf.format, {desc="Format Buffer"})
+        vim.keymap.set("n", "<leader>cf", vim.lsp.buf.format, {desc="Format Buffer"})
     end
 }
