@@ -27,6 +27,7 @@ return {
                 null_ls.builtins.formatting.black,
                 null_ls.builtins.formatting.gofmt,
                 null_ls.builtins.formatting.clang_format,
+                null_ls.builtins.formatting.shfmt,
                 null_ls.builtins.diagnostics.pylint, lua_format
             },
             debug = true
