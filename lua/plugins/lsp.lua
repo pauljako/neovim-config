@@ -4,9 +4,12 @@ return {
         config = function() require('mason').setup() end
     }, {
         "williamboman/mason-lspconfig.nvim",
+        config = function() require('mason-lspconfig').setup() end
+    }, {
+        "WhoIsSethDaniel/mason-tool-installer.nvim",
         config = function()
-            require('mason-lspconfig').setup {
-                ensure_installed = {"pyright", "gopls"}
+            require('mason-tool-installer').setup {
+                ensure_installed = {"pyright", "gopls", "luaformatter", "shfmt", "clang-format", "biome", "prettier"}
             }
         end
     }, {
